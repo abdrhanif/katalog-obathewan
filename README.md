@@ -1,3 +1,5 @@
+![Katalog Obat Hewan](assets/banner.png)
+
 # Katalog Obat Hewan (Veterinary Drug Catalog & Prescription System)
 
 A comprehensive, clinical-grade veterinary pharmacology reference and prescription management application for veterinary practitioners.
